@@ -11,8 +11,13 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0151-reverse-words-in-a-string](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Two Pointers
+|  |
+| ------- |
+| [0151-reverse-words-in-a-string](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 <!---LeetCode Topics End-->
