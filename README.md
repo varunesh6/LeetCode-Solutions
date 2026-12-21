@@ -19,5 +19,14 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
+## Array
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
