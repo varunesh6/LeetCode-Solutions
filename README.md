@@ -11,6 +11,7 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Sliding Window
 |  |
@@ -38,9 +39,14 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
