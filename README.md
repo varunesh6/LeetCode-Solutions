@@ -7,6 +7,7 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3842-toggle-light-bulbs](https://github.com/varunesh6/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -30,10 +31,12 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 | [0014-longest-common-prefix](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [3842-toggle-light-bulbs](https://github.com/varunesh6/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [3842-toggle-light-bulbs](https://github.com/varunesh6/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -60,4 +63,8 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/varunesh6/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
