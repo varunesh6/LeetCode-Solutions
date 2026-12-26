@@ -11,6 +11,7 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Sliding Window
@@ -26,6 +27,7 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 ## Sorting
@@ -53,4 +55,8 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0176-second-highest-salary) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
