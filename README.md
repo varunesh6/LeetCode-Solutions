@@ -7,6 +7,7 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [3842-toggle-light-bulbs](https://github.com/varunesh6/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -14,6 +15,7 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 | [0003-longest-substring-without-repeating-characters](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Sliding Window
 |  |
@@ -30,11 +32,13 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 | ------- |
 | [0014-longest-common-prefix](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [3842-toggle-light-bulbs](https://github.com/varunesh6/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [3842-toggle-light-bulbs](https://github.com/varunesh6/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
