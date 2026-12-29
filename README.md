@@ -64,6 +64,7 @@ A collection of Java solutions for LeetCode problems, focused on Data Structures
 | [0176-second-highest-salary](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0176-second-highest-salary) |
 | [0178-rank-scores](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0178-rank-scores) |
 | [0182-duplicate-emails](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0182-duplicate-emails) |
+| [0577-employee-bonus](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0577-employee-bonus) |
 | [0627-swap-sex-of-employees](https://github.com/varunesh6/LeetCode-Solutions/tree/master/0627-swap-sex-of-employees) |
 ## Trie
 |  |
